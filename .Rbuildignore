@@ -23,3 +23,5 @@
 ^revdep$
 ^share$
 ^tmp$
+^.*\.Rproj$
+^\.Rproj\.user$

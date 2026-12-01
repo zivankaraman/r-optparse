@@ -2,8 +2,8 @@
 
 ## Bug fixes and minor improvements
 
-- `OptionParser()` now inserts `"Rscript"` between `"Usage:"` and `"%prog"` in usage message on Windows, since one can't make R scripts executable, so must always use `Rscript` ([#61](https://github.com/trevorld/r-optparse/issues/61 "R scripts can't be made executable on Windows")).
-- `get_Rscript_filename()` now encloses `prog` in double quotes if it contains spaces (on Windows only) ([#62](https://github.com/trevorld/r-optparse/issues/62 "script file name including spaces")).
+- Add function `sh_quote()` that quotes file paths for the shell only when necessary
+- `get_Rscript_filename()` is now exported ([#64](https://github.com/trevorld/r-optparse/issues/64 "Export script filename helper function")).
 
 # optparse 1.8.2
 
